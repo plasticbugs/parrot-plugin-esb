@@ -52,4 +52,4 @@ You can find MAME at https://www.mamedev.org. The zip reader follows Mark Adler'
 
 The plugin itself is by Parrot Cart, and it's free. Its source is linked next to its download.
 
-Star Wars and The Empire Strikes Back are trademarks of Lucasfilm Ltd. This plugin contains none of the game.
+Star Wars and The Empire Strikes Back are trademarks of their owners. This plugin isn't made or approved by them. It contains none of the game.
