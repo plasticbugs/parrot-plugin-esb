@@ -1,8 +1,8 @@
 # The Empire Strikes Back (ESB.CVP): Atari's 1985 arcade game on the
 # ColecoVision. The Star Wars plugin's sources built with SW_ESB: the same
 # board with the game's ROM banked three ways, one of them by the
-# 137412-101 slapstic, from the user's own ROMs on the card (/ESB). RESET
-# goes back to the menu.
+# 137412-101 slapstic, from the user's own ROMs on the card (NEEDS
+# /ARCADE/esb.zip). RESET goes back to the menu.
 #
 #   cmake -B build -G Ninja -DPICO_SDK_PATH=$HOME/pico-sdk
 #   ninja -C build                      -> build/ESB.CVP
@@ -53,5 +53,5 @@ endforeach()
 set_property(SOURCE ${usb_os} APPEND PROPERTY COMPILE_OPTIONS -Os)
 pico_enable_stdio_usb(esb 0)
 pico_enable_stdio_uart(esb 0)
-cvcart_plugin(esb ID parrotcart.esb NAME "Empire Strikes Back" VERSION 0.1.12 BY "Parrot Cart"
-              HOME /ESB USES usb-host ICON src/esb_icon.txt FILE ESB.CVP README CART-README.md)
+cvcart_plugin(esb ID parrotcart.esb NAME "Empire Strikes Back" VERSION 0.1.13 BY "Parrot Cart"
+              NEEDS /ARCADE/esb.zip USES usb-host ICON src/esb_icon.txt FILE ESB.CVP README CART-README.md)

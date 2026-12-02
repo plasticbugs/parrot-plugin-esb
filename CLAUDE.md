@@ -53,8 +53,9 @@ in CMakeLists.txt sets SOURCE_DATE_EPOCH for that. Another GCC makes a
 different file. It may work, but it won't match the release.
 
 To try it, copy `build/ESB.CVP` into `/PLUGINS` on the card, and the ROMs from
-MAME's `esb` set in `/ESB`. Then start it from the cart's menu. RESET on the
-console goes back to the menu.
+MAME's `esb` set in `/ARCADE` (or anywhere the menu is shown them, cart
+firmware 1.11). Then start it from the cart's menu. RESET on the console goes
+back to the menu.
 
 ## Releases
 
