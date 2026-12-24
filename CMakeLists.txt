@@ -45,5 +45,5 @@ cvsd_use(esb)
 cvpad_use(esb ONE_PAD)                      # USB game pads (one: a one-player game): the port is a host
 pico_enable_stdio_usb(esb 0)
 pico_enable_stdio_uart(esb 0)
-cvcart_plugin(esb ID parrotcart.esb NAME "Empire Strikes Back" VERSION 0.1.14 BY "Parrot Cart"
+cvcart_plugin(esb ID parrotcart.esb NAME "Empire Strikes Back" VERSION 0.1.15 BY "Parrot Cart"
               NEEDS /ARCADE/esb.zip USES usb-host ICON src/esb_icon.txt FILE ESB.CVP README CART-README.md)
